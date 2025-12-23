@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Merry Christmas WebGL",
+  "description": "An interactive 3D Christmas experience featuring particle systems, gesture control via MediaPipe, and a celestial photo nebula.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
